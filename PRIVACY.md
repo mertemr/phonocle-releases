@@ -1,5 +1,7 @@
 # Privacy policy
 
+The current version is at https://mertemr.github.io/phonocle-releases/privacy/
+
 Phonocle Webcam (the Android app) and the Phonocle PC app work only on your local network.
 
 ## What the app uses
@@ -13,9 +15,10 @@ Phonocle Webcam (the Android app) and the Phonocle PC app work only on your loca
 
 ## What is stored
 
-Only on the phone, in the app's private storage: your camera settings and the list of PCs you
-approved (their name and a random ID the PC app made up). Uninstalling the app or "Forget PCs"
-in the settings removes them. The app has no account and backups are turned off.
+Only on your devices. The phone keeps, in the app's private storage, your camera settings and the list of PCs you
+approved (their name and a random ID the PC app made up). The PC app keeps its settings and the phones it
+connected to in its own settings file. Uninstalling an app removes its data; "Forget all PCs"
+in the phone's settings also clears the list. The app has no account and backups are turned off.
 
 ## What is shared
 

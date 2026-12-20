@@ -5,13 +5,15 @@ with the hardware H.264 or HEVC encoder, the PC app finds the phone on the local
 feeds a virtual camera, so any app that uses a webcam (browsers, video calls, OBS) can use the
 phone. No account, no cloud, no cables.
 
-This repository holds the PC app downloads and the privacy policy. The phone app is on Google
+Website: https://mertemr.github.io/phonocle-releases/
+
+This repository holds the PC app downloads, the website and the privacy policy. The phone app is on Google
 Play (closed testing for now).
 
 ## Install
 
 1. Install **Phonocle Webcam** on the phone (Android 10 or newer) from Google Play.
-2. Download the PC app from the [latest release](https://github.com/mertemr/phonocle-releases/releases/latest):
+2. Download the PC app from the [latest release](https://github.com/mertemr/phonocle-releases/releases):
    - **Windows 10 and 11** (preview): `Phonocle-<version>-setup.exe`. The installer registers the
      "Phonocle" camera and removes it on uninstall.
    - **Debian and Ubuntu**: `phonocle_<version>_amd64.deb`
@@ -29,7 +31,7 @@ Play (closed testing for now).
 
 ## Privacy
 
-Phonocle works only on your local network and collects nothing. See [PRIVACY.md](PRIVACY.md).
+Phonocle works only on your local network and collects nothing. See the [privacy policy](https://mertemr.github.io/phonocle-releases/privacy/).
 
 ## Contact
 
