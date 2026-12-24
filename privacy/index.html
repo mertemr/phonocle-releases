@@ -29,7 +29,7 @@
 
   <main id="main" class="wrap prose">
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated: 20 December 2026</p>
+    <p class="updated">Last updated: 24 December 2026</p>
 
     <p>Phonocle Webcam (the Android app) and the Phonocle PC app work only on your local network.
       They collect nothing and send nothing to the developer or to anyone else.</p>
@@ -37,18 +37,33 @@
     <h2>What the apps use</h2>
     <ul>
       <li><strong>Camera:</strong> the image is encoded on the phone and sent only to a PC on your local
-        network that you approved on the phone. Nothing is recorded or stored.</li>
+        network that you approved on the phone. If you turn off "Ask before a new PC connects", any PC on
+        your network that you have not denied can connect and get the image without your approval.
+        Nothing is recorded or stored. You can switch the camera off and use only the sound.</li>
+      <li><strong>Microphone:</strong> off until you allow it on the phone and turn it on. The sound is sent
+        only to the connected PC that you approved, and never to a PC that got in because asking was turned
+        off. It is not recorded or stored. Once you have allowed the microphone, any PC you approve,
+        including PCs approved earlier, can also turn it on. It keeps running while the app is in the
+        background and, if you leave it on, starts again with the next PC you approved. The notification
+        says when it is on, Android shows its own microphone indicator, and you can turn it off in the app
+        or take the permission back in Android's settings.</li>
+      <li><strong>PC sound:</strong> when it is turned on, on the phone or the PC, the connected PC sends the
+        sound it plays to the phone, which plays it and does not store it. The PC asks you before a phone
+        gets its sound for the first time, unless you turned it on there yourself.</li>
+      <li><strong>No encryption:</strong> the video and the sound are not encrypted on your local network, so
+        use Phonocle only on networks you trust.</li>
       <li><strong>Network:</strong> the phone answers discovery requests from PCs on the same network and
-        accepts connections from them. Neither app connects to the internet.</li>
-      <li><strong>Notifications:</strong> the phone shows a notification while the camera is in use and
-        asks you to approve a new PC.</li>
+        accepts connections from them. Neither app connects to the internet. Only the Windows installer can
+        download VB-CABLE from VB-Audio, and only if you choose that option.</li>
+      <li><strong>Notifications:</strong> the phone shows a notification while the app waits for or serves a
+        PC, says when the microphone is on, and asks you to approve a new PC.</li>
     </ul>
 
     <h2>What is stored</h2>
-    <p>Only on your devices. The phone keeps your camera settings and the list of PCs you approved
+    <p>Only on your devices. The phone keeps your camera and sound settings and the list of PCs you approved
       (each PC's name and a random ID the PC app made up) in the app's private storage. The PC app keeps
-      its settings and the phones it connected to in its own settings file. Uninstalling an app removes
-      its data; on the phone, "Forget all PCs" in the settings also clears the list. There are no
+      its settings, the phones it connected to and whether each may play its sound in its own settings file.
+      Uninstalling the phone app removes its data; "Forget all PCs" in its settings also clears the list. There are no
       accounts, and the phone app's data is not included in device backups.</p>
 
     <h2>What is shared</h2>

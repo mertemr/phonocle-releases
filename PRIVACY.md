@@ -7,18 +7,34 @@ Phonocle Webcam (the Android app) and the Phonocle PC app work only on your loca
 ## What the app uses
 
 - **Camera:** the image is encoded on the phone and sent only to a PC on your local network
-  that you approved on the phone. Nothing is recorded or stored.
+  that you approved on the phone. If you turn off "Ask before a new PC connects", any PC on
+  your network that you have not denied can connect and get the image without your approval.
+  Nothing is recorded or stored. You can switch the camera off and use only the sound.
+- **Microphone:** off until you allow it on the phone and turn it on. The sound is sent only to
+  the connected PC that you approved, and never to a PC that got in because asking was turned
+  off. It is not recorded or stored. Once you have allowed the microphone, any PC you approve,
+  including PCs approved earlier, can also turn it on. It keeps running while the app is in the
+  background and, if you leave it on, starts again with the next PC you approved. The
+  notification says when it is on, Android shows its own microphone indicator, and you can turn
+  it off in the app or take the permission back in Android's settings.
+- **PC sound:** when it is turned on, on the phone or the PC, the connected PC sends the
+  sound it plays to the phone, which plays it and does not store it. The PC asks you before a
+  phone gets its sound for the first time, unless you turned it on there yourself.
+- **No encryption:** the video and the sound are not encrypted on your local network, so use
+  Phonocle only on networks you trust.
 - **Network:** the phone answers discovery probes from PCs on the same network and accepts
-  connections from them. It does not connect to the internet.
-- **Notifications:** a notification shows while the camera is in use and asks you to approve
-  a new PC.
+  connections from them. Neither app connects to the internet. Only the Windows installer can
+  download VB-CABLE from VB-Audio, and only if you choose that option.
+- **Notifications:** a notification shows while the app waits for or serves a PC, says when
+  the microphone is on, and asks you to approve a new PC.
 
 ## What is stored
 
-Only on your devices. The phone keeps, in the app's private storage, your camera settings and the list of PCs you
-approved (their name and a random ID the PC app made up). The PC app keeps its settings and the phones it
-connected to in its own settings file. Uninstalling an app removes its data; "Forget all PCs"
-in the phone's settings also clears the list. The app has no account and backups are turned off.
+Only on your devices. The phone keeps, in the app's private storage, your camera and sound settings
+and the list of PCs you approved (their name and a random ID the PC app made up). The PC app keeps
+its settings, the phones it connected to and whether each may play its sound in its own settings
+file. Uninstalling the phone app removes its data; "Forget all PCs" in the phone's settings also
+clears the list. The app has no account and backups are turned off.
 
 ## What is shared
 
@@ -29,4 +45,4 @@ and no data leaves your local network.
 
 Questions: mert@mertemr.com
 
-Last updated: 2026-12-20.
+Last updated: 2026-12-24.

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Phonocle: your Android phone as a webcam</title>
-  <meta name="description" content="Phonocle turns an Android phone into a webcam for a Windows or Linux PC over Wi-Fi. No account, no cloud, no cables.">
+  <title>Phonocle: your Android phone as a webcam and microphone</title>
+  <meta name="description" content="Phonocle turns an Android phone into a webcam and microphone for a Windows or Linux PC over Wi-Fi. No account, no cloud, no cables.">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/downloads.js" defer></script>
@@ -31,9 +31,10 @@
   <main id="main">
     <div class="wrap hero">
       <div>
-        <h1>Use your phone as your PC's webcam</h1>
+        <h1>Use your phone as your PC's webcam and microphone</h1>
         <p class="lead">Phonocle streams an Android phone's camera to a Windows or Linux PC over Wi-Fi.
-          Every app that uses a webcam sees it as a camera called Phonocle: browsers, video calls, OBS.</p>
+          Every app that uses a webcam sees it as a camera called Phonocle: browsers, video calls, OBS.
+          The phone can also be the PC's microphone and play the PC's sound.</p>
         <div class="actions">
           <a class="button" id="primary-download" href="#download">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
@@ -72,12 +73,16 @@
             <p>No addresses to type and no firewall rules. Each new PC is approved on the phone once.</p>
           </li>
           <li>
+            <h3>Microphone and PC sound</h3>
+            <p>Camera, microphone and PC sound each have their own switch. Use one of them or all three.</p>
+          </li>
+          <li>
             <h3>Full camera control</h3>
             <p>Lens, resolution, exposure, focus, white balance, zoom and torch, from the phone or the PC.</p>
           </li>
           <li>
             <h3>Stays on your network</h3>
-            <p>No account, no cloud service, no tracking. The video never leaves your Wi-Fi.</p>
+            <p>No account, no cloud service, no tracking. Video and sound never leave your Wi-Fi.</p>
           </li>
         </ul>
       </div>
@@ -97,6 +102,9 @@
         </ol>
         <p class="note">On Linux, Phonocle needs the <code>v4l2loopback</code> kernel module
           (<code>v4l2loopback-dkms</code> on Arch, Debian and Ubuntu). The PC app offers to add its camera the first time it runs.</p>
+        <p class="note">For the microphone, choose the <strong>Phonocle</strong> input on Linux. On Windows it needs
+          <a href="https://vb-audio.com/Cable/">VB-CABLE</a> by VB-Audio, which the Phonocle installer can download;
+          then choose <strong>CABLE Output</strong> as the microphone.</p>
       </div>
     </section>
 
