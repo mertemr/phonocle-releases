@@ -266,38 +266,96 @@ section h2 {
 }
 
 /* Downloads */
+.downloads,
+.downloads ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 .downloads {
-  width: 100%;
   max-width: 48rem;
-  border-collapse: collapse;
+  border-top: 1px solid var(--line);
   font-variant-numeric: tabular-nums;
 }
 
-.downloads th,
-.downloads td {
-  text-align: left;
-  padding: 0.75rem 0.5rem;
+.downloads > li {
   border-bottom: 1px solid var(--line);
-  vertical-align: top;
 }
 
-.downloads th {
-  font-size: 0.85rem;
-  font-weight: 600;
+.download,
+.downloads summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0.5rem;
+}
+
+.downloads .size {
+  flex-shrink: 0;
   color: var(--muted);
-}
-
-.downloads td:last-child,
-.downloads th:last-child {
-  text-align: right;
-  white-space: nowrap;
 }
 
 .downloads .file {
   display: block;
   font-size: 0.85rem;
   color: var(--muted);
-  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
+.downloads summary {
+  position: relative;
+  padding-left: 2rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.downloads summary::-webkit-details-marker {
+  display: none;
+}
+
+.downloads summary::before {
+  content: "";
+  position: absolute;
+  left: 0.65rem;
+  top: 1.25rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+  transition: transform 150ms ease-out;
+}
+
+.downloads details[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.downloads summary:hover {
+  background: var(--surface);
+}
+
+.downloads summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.downloads .group {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.downloads details ul {
+  padding: 0 0 0.75rem 1.5rem;
+}
+
+.command {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+  user-select: all;
 }
 
 .skeleton {
@@ -400,7 +458,8 @@ section h2 {
 
 @media (prefers-reduced-motion: reduce) {
   .button,
-  .skeleton {
+  .skeleton,
+  .downloads summary::before {
     transition: none;
     animation: none;
   }

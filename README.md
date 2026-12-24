@@ -17,12 +17,12 @@ Play (closed testing for now).
 2. Download the PC app from the [latest release](https://github.com/mertemr/phonocle-releases/releases):
    - **Windows 10 and 11** (preview): `Phonocle-<version>-setup.exe`. The installer registers the
      "Phonocle" camera and removes it on uninstall.
-   - **Debian and Ubuntu**: `phonocle_<version>_amd64.deb`
+   - **Debian 13**: `phonocle_<version>_amd64.deb`
    - **Arch Linux**: `phonocle-<version>-x86_64.pkg.tar.zst`
    - **Other Linux**: `phonocle-<version>-x86_64.tar.gz`, with an install script.
 
-   Linux needs the `v4l2loopback` kernel module (`v4l2loopback-dkms` on Arch, Debian and Ubuntu);
-   install it separately.
+   Linux needs the `v4l2loopback` kernel module (`v4l2loopback-dkms` on Arch, Debian and Ubuntu,
+   `v4l2loopback` from RPM Fusion on Fedora); install it separately.
 3. Put the phone and the PC on the same network. Guest networks that isolate clients block it.
 4. Open Phonocle on the phone, then on the PC. Pick the phone in the PC app and approve the PC on
    the phone once.

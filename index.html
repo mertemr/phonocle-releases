@@ -101,7 +101,8 @@
           <li>In your video app, choose the camera named <strong>Phonocle</strong>.</li>
         </ol>
         <p class="note">On Linux, Phonocle needs the <code>v4l2loopback</code> kernel module
-          (<code>v4l2loopback-dkms</code> on Arch, Debian and Ubuntu). The PC app offers to add its camera the first time it runs.</p>
+          (<code>v4l2loopback-dkms</code> on Arch, Debian and Ubuntu, <code>v4l2loopback</code> from
+          <a href="https://rpmfusion.org/Configuration">RPM Fusion</a> on Fedora, followed by one restart). The PC app offers to add its camera the first time it runs.</p>
         <p class="note">For the microphone, choose the <strong>Phonocle</strong> input on Linux. On Windows it needs
           <a href="https://vb-audio.com/Cable/">VB-CABLE</a> by VB-Audio, which the Phonocle installer can download;
           then choose <strong>CABLE Output</strong> as the microphone.</p>
@@ -113,21 +114,14 @@
         <h2 id="download-title">Download</h2>
         <p class="section-lead">The newest release, straight from GitHub. Windows support is a preview.</p>
 
-        <div id="downloads" aria-live="polite">
-          <table class="downloads">
-            <thead>
-              <tr><th scope="col">System</th><th scope="col">Size</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><span class="skeleton"></span></td><td><span class="skeleton skeleton-short"></span></td></tr>
-              <tr><td><span class="skeleton"></span></td><td><span class="skeleton skeleton-short"></span></td></tr>
-              <tr><td><span class="skeleton"></span></td><td><span class="skeleton skeleton-short"></span></td></tr>
-              <tr><td><span class="skeleton"></span></td><td><span class="skeleton skeleton-short"></span></td></tr>
-              <tr><td><span class="skeleton"></span></td><td><span class="skeleton skeleton-short"></span></td></tr>
-            </tbody>
-          </table>
+        <div id="downloads">
+          <ul class="downloads">
+            <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
+            <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
+            <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
+          </ul>
         </div>
-        <p class="release-meta" id="release-meta">
+        <p class="release-meta" id="release-meta" role="status">
           All releases and checksums are on <a href="https://github.com/mertemr/phonocle-releases/releases">GitHub</a>.
         </p>
       </div>
