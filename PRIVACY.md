@@ -17,6 +17,16 @@ Phonocle Webcam (the Android app) and the Phonocle PC app work only on your loca
   background and, if you leave it on, starts again with the next PC you approved. The
   notification says when it is on, Android shows its own microphone indicator, and you can turn
   it off in the app or take the permission back in Android's settings.
+- **Phone sound:** off until you or the connected PC turns it on and you confirm it on the
+  phone. It is the sound other apps play on the phone, such as music, videos and games. Android
+  asks you every time and calls it sharing your screen, but Phonocle takes only the sound and
+  never the picture. Android also requires the microphone permission for this, even when the
+  microphone is off. The sound is sent only to the connected PC that you approved, and never to
+  a PC that got in because asking was turned off. It is not recorded or stored. It keeps running
+  while the app is in the background. Your confirmation is for that PC only: it ends when you
+  turn phone sound off, stop the app or connect another PC, or 30 seconds after the PC
+  disconnects. The notification says when it is on, and you can also end it with Android's own
+  screen sharing control. Apps can forbid this, and their sound is not sent.
 - **PC sound:** when it is turned on, on the phone or the PC, the connected PC sends the
   sound it plays to the phone, which plays it and does not store it. The PC asks you before a
   phone gets its sound for the first time, unless you turned it on there yourself.
@@ -26,7 +36,8 @@ Phonocle Webcam (the Android app) and the Phonocle PC app work only on your loca
   connections from them. Neither app connects to the internet. Only the Windows installer can
   download VB-CABLE from VB-Audio, and only if you choose that option.
 - **Notifications:** a notification shows while the app waits for or serves a PC, says when
-  the microphone is on, and asks you to approve a new PC.
+  the microphone or phone sound is on, and asks you to approve a new PC or to confirm phone
+  sound.
 
 ## What is stored
 
@@ -45,4 +56,4 @@ and no data leaves your local network.
 
 Questions: mert@mertemr.com
 
-Last updated: 2026-12-24.
+Last updated: 2026-12-26.

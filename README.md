@@ -1,10 +1,10 @@
 # Phonocle
 
 Phonocle turns an Android phone into a webcam and microphone for a PC over Wi-Fi, and can play the
-PC's sound on the phone. The phone encodes its camera with the hardware H.264 or HEVC encoder, the
-PC app finds the phone on the local network and feeds a virtual camera, so any app that uses a
-webcam (browsers, video calls, OBS) can use the phone. Camera, microphone and PC sound each have
-their own switch. No account, no cloud, no cables.
+PC's sound on the phone and the phone's sound on the PC. The phone encodes its camera with the
+hardware H.264 or HEVC encoder, the PC app finds the phone on the local network and feeds a virtual
+camera, so any app that uses a webcam (browsers, video calls, OBS) can use the phone. The camera and
+the sound of each direction have their own switch. No account, no cloud, no cables.
 
 Website: https://mertemr.github.io/phonocle-releases/
 
@@ -13,7 +13,7 @@ Play (closed testing for now).
 
 ## Install
 
-1. Install **Phonocle Webcam** on the phone (Android 10 or newer) from Google Play.
+1. Install **Phonocle** on the phone (Android 10 or newer) from Google Play.
 2. Download the PC app from the [latest release](https://github.com/mertemr/phonocle-releases/releases):
    - **Windows 10 and 11** (preview): `Phonocle-<version>-setup.exe`. The installer registers the
      "Phonocle" camera and removes it on uninstall.
@@ -31,9 +31,11 @@ Play (closed testing for now).
    the phone once.
 5. Choose the **Phonocle** camera in your video app.
 
-### Microphone and PC sound
+### Sound
 
-Both are off until you turn them on, on the phone or the PC. They need version 0.6.0 on both.
+All sound is off until you turn it on, on the phone or the PC. **Phone audio** sends the microphone,
+the phone's sound or both to the PC, **PC audio** is the other direction. Phone sound, volume and mute
+need version 0.7.0 on both.
 
 - **Microphone on Linux:** choose the **Phonocle** input in your app. It needs PipeWire.
 - **Microphone on Windows:** it needs [VB-CABLE](https://vb-audio.com/Cable/) by VB-Audio. The
@@ -41,8 +43,10 @@ Both are off until you turn them on, on the phone or the PC. They need version 0
   Virtual Cable)** as the microphone, and keep your speakers as the Windows default output. VB-CABLE
   is donationware and not part of Phonocle; professional use needs a licence from VB-Audio.
 - **PC sound:** plays on the phone what the PC plays. If the phone turns it on, the PC asks first.
+- **Phone sound:** plays on the PC what the phone plays. Android asks you each time and calls it screen
+  sharing, but only the sound is sent. Some apps do not allow it and stay silent.
 
-Use headphones when both are on, to avoid an echo.
+Use headphones when the microphone and PC sound are both on, to avoid an echo.
 
 `SHA256SUMS` in each release lists the checksums of the files.
 
