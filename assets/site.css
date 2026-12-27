@@ -2,11 +2,11 @@
   color-scheme: light;
   --bg: #ffffff;
   --surface: #f5f5f8;
-  --text: #16171f;
+  --text: #222831;
   --muted: #5b5d6b;
   --line: #e6e6ec;
-  --accent: #5d5294;
-  --accent-strong: #423a6a;
+  --accent: #30475e;
+  --accent-strong: #222831;
   --on-accent: #ffffff;
   --radius: 12px;
   --max: 68rem;
@@ -204,10 +204,18 @@ code {
   font-size: 0.9rem;
 }
 
-.diagram {
+/* App screenshots */
+.shot {
+  display: block;
   width: 100%;
+  max-width: 17rem;
   height: auto;
-  color: var(--muted);
+  margin-inline: auto;
+  border-radius: 1.5rem;
+}
+
+.hero-shot {
+  max-width: 18rem;
 }
 
 /* Sections */
@@ -244,6 +252,46 @@ section h2 {
 .features p {
   margin: 0;
   color: var(--muted);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.split-reverse > .shot {
+  order: -1;
+}
+
+.split-reverse {
+  grid-template-columns: 1fr 1.3fr;
+}
+
+.points {
+  margin: 0;
+  max-width: 36rem;
+}
+
+.points dt {
+  font-weight: 600;
+}
+
+.points dd {
+  margin: 0 0 1.1rem;
+  color: var(--muted);
+}
+
+.aside {
+  max-width: 36rem;
+  margin: 1.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.flush {
+  margin-bottom: 0;
 }
 
 .steps {
@@ -447,8 +495,13 @@ section h2 {
     padding-block: 3rem 2.5rem;
   }
 
-  .diagram {
-    max-width: 26rem;
+  .split,
+  .split-reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .split-reverse > .shot {
+    order: 0;
   }
 
   .features {
@@ -467,4 +520,11 @@ section h2 {
 
 .note code {
   background: var(--bg);
+}
+
+/* The features start right below the hero, so narrow screens keep one line of links. */
+@media (max-width: 26rem) {
+  .site-header nav li:has([href="#features"]) {
+    display: none;
+  }
 }

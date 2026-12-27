@@ -20,6 +20,7 @@
       </a>
       <nav aria-label="Main">
         <ul>
+          <li><a href="#features">Features</a></li>
           <li><a href="#setup">Setup</a></li>
           <li><a href="#download">Download</a></li>
           <li><a href="privacy/">Privacy</a></li>
@@ -44,47 +45,84 @@
         <p class="hint" id="primary-hint">Free. Windows 10 and 11, Linux. The phone app needs Android 10 or newer.</p>
       </div>
 
-      <svg class="diagram" viewBox="0 0 360 240" role="img" aria-labelledby="diagram-title">
-        <title id="diagram-title">A phone on the left sends video over Wi-Fi to a PC monitor on the right.</title>
-        <rect x="24" y="52" width="82" height="152" rx="14" fill="none" stroke="currentColor" stroke-width="3"/>
-        <circle cx="65" cy="76" r="9" fill="none" stroke="#5d5294" stroke-width="3"/>
-        <circle cx="65" cy="76" r="3" fill="#5d5294"/>
-        <path d="M128 112c18-14 38-14 56 0M138 126c11-8 25-8 36 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="156" cy="138" r="3.5" fill="currentColor"/>
-        <rect x="204" y="62" width="132" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="3"/>
-        <rect x="216" y="74" width="108" height="68" rx="4" fill="#5d5294" fill-opacity="0.1"/>
-        <circle cx="270" cy="102" r="14" fill="none" stroke="#5d5294" stroke-width="3"/>
-        <path d="M252 132c5-10 12-14 18-14s13 4 18 14" fill="none" stroke="#5d5294" stroke-width="3" stroke-linecap="round"/>
-        <path d="M256 154v22M240 178h60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-      </svg>
+      <img class="shot hero-shot" src="assets/live.webp" width="640" height="1280"
+        alt="Phonocle on the phone, live to a PC: the camera picture, switches for the camera, phone audio and PC audio, and two level meters.">
     </div>
 
-    <section aria-labelledby="features-title">
+    <section id="features" aria-labelledby="camera-title">
       <div class="wrap">
-        <h2 id="features-title">What it does</h2>
-        <p class="section-lead">The phone encodes the video in hardware and sends it over your Wi-Fi. The PC hands it to your apps as an ordinary camera.</p>
+        <h2 id="camera-title">A camera you can adjust</h2>
+        <p class="section-lead">The phone encodes the video in hardware, in H.264 or HEVC and up to 4K if its camera supports it.
+          Change the settings on the phone or the PC; both stay in step.</p>
         <ul class="features">
           <li>
-            <h3>Up to 4K</h3>
-            <p>H.264 or HEVC from the phone's hardware encoder, at the frame rates its camera supports.</p>
+            <h3>Up to four phones at once</h3>
+            <p>Each phone gets its own tab in the PC app and its own camera: Phonocle, Phonocle 2 and so on.</p>
           </li>
           <li>
-            <h3>Finds the phone by itself</h3>
-            <p>No addresses to type and no firewall rules. Each new PC is approved on the phone once.</p>
+            <h3>Eco, Balanced or Performance</h3>
+            <p>Pick 720p at 30 frames per second, 1080p at 30 or 1080p at 60, or set everything yourself.</p>
           </li>
           <li>
-            <h3>Sound in both directions</h3>
-            <p>Use the phone's microphone on the PC, hear the phone on the PC or the PC on the phone. Each has its own volume.</p>
+            <h3>Lens, light and focus</h3>
+            <p>Lens, zoom, exposure, focus, white balance and torch, from either device.</p>
           </li>
           <li>
-            <h3>Full camera control</h3>
-            <p>Lens, resolution, exposure, focus, white balance, zoom and torch, from the phone or the PC.</p>
-          </li>
-          <li>
-            <h3>Stays on your network</h3>
-            <p>No account, no cloud service, no tracking. Video and sound never leave your Wi-Fi.</p>
+            <h3>The right shape</h3>
+            <p>Rotate, mirror or crop to 16:9, 4:3, 1:1 or 9:16. A phone standing upright can still give a wide picture.</p>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="sound-title">
+      <div class="wrap split">
+        <div>
+          <h2 id="sound-title">Sound in both directions</h2>
+          <p class="section-lead">Camera and sound have separate switches, so the phone can be just a microphone or just a speaker.</p>
+          <dl class="points">
+            <dt>Microphone</dt>
+            <dd>Talk through the phone. It can reduce background noise and cancel echo if the phone supports it.</dd>
+            <dt>Phone sound</dt>
+            <dd>Hear on the PC what the phone plays. Android asks you each time, and some apps do not allow it.</dd>
+            <dt>PC audio</dt>
+            <dd>Hear on the phone what the PC plays. The PC asks before a phone gets its sound for the first time.</dd>
+            <dt>Volume and mute</dt>
+            <dd>Set each sound on its own from the phone or the PC. Meters show the level in each direction.</dd>
+          </dl>
+          <p class="aside">New in 0.7.0: phone sound, volume, mute and microphone clean-up. Update the phone and the PC together.
+            On Windows 10, phone sound and PC audio cannot run at the same time.</p>
+        </div>
+        <img class="shot" src="assets/sound-only.webp" width="640" height="1280" loading="lazy"
+          alt="The camera is off and the phone audio menu is open, with Microphone, Phone sound and Both.">
+      </div>
+    </section>
+
+    <section aria-labelledby="calls-title">
+      <div class="wrap split split-reverse">
+        <div>
+          <h2 id="calls-title">Made for long calls</h2>
+          <p class="section-lead">Dim the phone and leave it on its stand. The black screen still shows the PC, the time and what is on.</p>
+          <dl class="points">
+            <dt>Heat protection</dt>
+            <dd>Turn it on to lower the quality when the phone gets hot. At critical heat the camera stops.</dd>
+            <dt>No frozen picture</dt>
+            <dd>When the camera goes off or the connection drops, video apps see the Phonocle logo.</dd>
+            <dt>Reconnects by itself</dt>
+            <dd>The PC app finds the phone and remembers it. Phones you no longer use can be removed from the list.</dd>
+          </dl>
+        </div>
+        <img class="shot" src="assets/dimmed.webp" width="640" height="1280" loading="lazy"
+          alt="The dimmed phone screen: black, with the PC's name, the connection time and icons for the active streams.">
+      </div>
+    </section>
+
+    <section aria-labelledby="network-title">
+      <div class="wrap">
+        <h2 id="network-title">Stays on your network</h2>
+        <p class="section-lead flush">No account, no cloud service, no tracking. You approve each new PC on the phone, and the microphone
+          goes only to a PC you approved. Video and sound are not encrypted, so use Phonocle on networks you trust.
+          Read the <a href="privacy/">privacy policy</a>.</p>
       </div>
     </section>
 
@@ -103,9 +141,10 @@
         <p class="note">On Linux, Phonocle needs the <code>v4l2loopback</code> kernel module
           (<code>v4l2loopback-dkms</code> on Arch, Debian and Ubuntu, <code>v4l2loopback</code> from
           <a href="https://rpmfusion.org/Configuration">RPM Fusion</a> on Fedora, followed by one restart). The PC app offers to add its camera the first time it runs.</p>
-        <p class="note">For the microphone, choose the <strong>Phonocle</strong> input on Linux. On Windows it needs
+        <p class="note">For the microphone, choose the <strong>Phonocle</strong> input on Linux, which needs PipeWire. On Windows it needs
           <a href="https://vb-audio.com/Cable/">VB-CABLE</a> by VB-Audio, which the Phonocle installer can download;
-          then choose <strong>CABLE Output</strong> as the microphone.</p>
+          then choose <strong>CABLE Output</strong> as the microphone. Use headphones when the microphone and PC audio
+          are both on, to avoid an echo.</p>
       </div>
     </section>
 
