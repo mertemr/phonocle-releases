@@ -26,6 +26,7 @@
   const meta = document.getElementById("release-meta");
   const primary = document.getElementById("primary-download");
   const hint = document.getElementById("primary-hint");
+  const phone = document.getElementById("phone-download");
 
   const size = (bytes) => `${(bytes / 1048576).toFixed(1)} MB`;
 
@@ -147,6 +148,13 @@
     } catch {
       showError();
     }
+  }
+
+  // On a phone the app for the phone comes first.
+  if (/Android/i.test(navigator.userAgent)) {
+    primary.before(phone);
+    phone.classList.remove("button-quiet");
+    primary.classList.add("button-quiet");
   }
 
   addEventListener("hashchange", () => {

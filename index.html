@@ -21,8 +21,8 @@
       <nav aria-label="Main">
         <ul>
           <li><a href="#features">Features</a></li>
-          <li><a href="#setup">Setup</a></li>
           <li><a href="#download">Download</a></li>
+          <li><a href="#setup">Setup</a></li>
           <li><a href="privacy/">Privacy</a></li>
         </ul>
       </nav>
@@ -41,12 +41,18 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
             <span>Download for your PC</span>
           </a>
+          <a class="button button-quiet" id="phone-download" href="#phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+            <span>Get the phone app</span>
+          </a>
         </div>
-        <p class="hint" id="primary-hint">Free. Windows 10 and 11, Linux. The phone app needs Android 10 or newer.</p>
+        <p class="hint" id="primary-hint">Free. You need both apps: Windows 10, 11 or Linux on the PC, Android 10 or newer on the phone.</p>
       </div>
 
-      <img class="shot hero-shot" src="assets/live.webp" width="640" height="1280"
-        alt="Phonocle on the phone, live to a PC: the camera picture, switches for the camera, phone audio and PC audio, and two level meters.">
+      <div class="phone phone-hero">
+        <img src="assets/live.webp" width="640" height="1280"
+          alt="Phonocle on the phone, live to a PC: the camera picture, switches for the camera, phone audio and PC audio, and two level meters.">
+      </div>
     </div>
 
     <section id="features" aria-labelledby="camera-title">
@@ -75,7 +81,7 @@
       </div>
     </section>
 
-    <section aria-labelledby="sound-title">
+    <section class="band" aria-labelledby="sound-title">
       <div class="wrap split">
         <div>
           <h2 id="sound-title">Sound in both directions</h2>
@@ -93,8 +99,10 @@
           <p class="aside">New in 0.7.0: phone sound, volume, mute and microphone clean-up. Update the phone and the PC together.
             On Windows 10, phone sound and PC audio cannot run at the same time.</p>
         </div>
-        <img class="shot" src="assets/sound-only.webp" width="640" height="1280" loading="lazy"
-          alt="The camera is off and the phone audio menu is open, with Microphone, Phone sound and Both.">
+        <div class="phone">
+          <img src="assets/sound-only.webp" width="640" height="1280" loading="lazy"
+            alt="The camera is off and the phone audio menu is open, with Microphone, Phone sound and Both.">
+        </div>
       </div>
     </section>
 
@@ -112,8 +120,10 @@
             <dd>The PC app finds the phone and remembers it. Phones you no longer use can be removed from the list.</dd>
           </dl>
         </div>
-        <img class="shot" src="assets/dimmed.webp" width="640" height="1280" loading="lazy"
-          alt="The dimmed phone screen: black, with the PC's name, the connection time and icons for the active streams.">
+        <div class="phone phone-dark">
+          <img src="assets/dimmed.webp" width="640" height="1280" loading="lazy"
+            alt="The dimmed phone screen: black, with the PC's name, the connection time and icons for the active streams.">
+        </div>
       </div>
     </section>
 
@@ -126,14 +136,57 @@
       </div>
     </section>
 
+    <section id="download" class="band" aria-labelledby="download-title">
+      <div class="wrap">
+        <h2 id="download-title">Download</h2>
+        <p class="section-lead">Phonocle is two apps: one for the phone, one for the PC.</p>
+
+        <div class="panel phone-panel" id="phone">
+          <div>
+            <h3>Phone app</h3>
+            <p class="panel-lead">The app is in closed testing, so searching Google Play does not find it. If you were invited, use these links.</p>
+            <ol class="play-steps">
+              <li>
+                <p>Join the test with the Google account that was invited.</p>
+                <a class="button" href="https://play.google.com/apps/testing/com.mertemr.phonocle">Join the test</a>
+              </li>
+              <li>
+                <p>Then install Phonocle from Google Play.</p>
+                <a class="button button-quiet" href="https://play.google.com/store/apps/details?id=com.mertemr.phonocle">Open in Google Play</a>
+              </li>
+            </ol>
+            <p class="aside">Google Play says the page was not found? Join the test first, and check that the browser and the
+              Play Store use the invited account. After joining it can take a while until the app appears.</p>
+          </div>
+          <figure class="qr">
+            <img src="assets/play-qr.svg" width="176" height="176" alt="QR code for the Google Play test page">
+            <figcaption>Scan with the phone to join the test</figcaption>
+          </figure>
+        </div>
+
+        <div class="panel" id="pc">
+          <h3>PC app</h3>
+          <p class="panel-lead">The newest release, straight from GitHub. Windows support is a preview.</p>
+          <div id="downloads">
+            <ul class="downloads">
+              <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
+              <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
+              <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
+            </ul>
+          </div>
+          <p class="release-meta" id="release-meta" role="status">
+            All releases and checksums are on <a href="https://github.com/mertemr/phonocle-releases/releases">GitHub</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <section id="setup" aria-labelledby="setup-title">
       <div class="wrap">
         <h2 id="setup-title">Setup</h2>
         <p class="section-lead">You do this once for each PC.</p>
         <ol class="steps">
-          <li>Install <strong>Phonocle</strong> on the phone from Google Play. It is in closed testing:
-            if you were invited, <a href="https://play.google.com/apps/testing/com.mertemr.phonocle">join the test here</a>.</li>
-          <li>Install the PC app from the <a href="#download">downloads</a> below.</li>
+          <li>Install the <a href="#phone">phone app</a> and the <a href="#pc">PC app</a>.</li>
           <li>Put the phone and the PC on the same network. Guest networks that keep devices apart will not work.</li>
           <li>Open Phonocle on the phone, then on the PC. Pick the phone in the PC app and allow the PC on the phone.</li>
           <li>In your video app, choose the camera named <strong>Phonocle</strong>.</li>
@@ -145,24 +198,6 @@
           <a href="https://vb-audio.com/Cable/">VB-CABLE</a> by VB-Audio, which the Phonocle installer can download;
           then choose <strong>CABLE Output</strong> as the microphone. Use headphones when the microphone and PC audio
           are both on, to avoid an echo.</p>
-      </div>
-    </section>
-
-    <section id="download" aria-labelledby="download-title">
-      <div class="wrap">
-        <h2 id="download-title">Download</h2>
-        <p class="section-lead">The newest release, straight from GitHub. Windows support is a preview.</p>
-
-        <div id="downloads">
-          <ul class="downloads">
-            <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
-            <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
-            <li class="download"><span class="skeleton"></span><span class="skeleton skeleton-short"></span></li>
-          </ul>
-        </div>
-        <p class="release-meta" id="release-meta" role="status">
-          All releases and checksums are on <a href="https://github.com/mertemr/phonocle-releases/releases">GitHub</a>.
-        </p>
       </div>
     </section>
   </main>

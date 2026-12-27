@@ -13,7 +13,9 @@ Play (closed testing for now).
 
 ## Install
 
-1. Install **Phonocle** on the phone (Android 10 or newer) from Google Play.
+1. Install **Phonocle** on the phone (Android 10 or newer). It is in closed testing, so searching
+   Google Play does not find it. With the invited Google account, [join the test](https://play.google.com/apps/testing/com.mertemr.phonocle)
+   first, then [install it from Google Play](https://play.google.com/store/apps/details?id=com.mertemr.phonocle).
 2. Download the PC app from the [latest release](https://github.com/mertemr/phonocle-releases/releases):
    - **Windows 10 and 11** (preview): `Phonocle-<version>-setup.exe`. The installer registers the
      "Phonocle" camera and removes it on uninstall.
