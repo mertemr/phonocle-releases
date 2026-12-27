@@ -1,12 +1,14 @@
 # Phonocle
 
+![Phonocle on a PC and on a phone, both showing the phone's camera picture](assets/hero.webp)
+
 Phonocle turns an Android phone into a webcam and microphone for a PC over Wi-Fi, and can play the
 PC's sound on the phone and the phone's sound on the PC. The phone encodes its camera with the
 hardware H.264 or HEVC encoder, the PC app finds the phone on the local network and feeds a virtual
 camera, so any app that uses a webcam (browsers, video calls, OBS) can use the phone. The camera and
 the sound of each direction have their own switch. No account, no cloud, no cables.
 
-Website: https://mertemr.github.io/phonocle-releases/
+**[Website and downloads](https://mertemr.github.io/phonocle-releases/)** · [All releases](https://github.com/mertemr/phonocle-releases/releases) · [Privacy policy](https://mertemr.github.io/phonocle-releases/privacy/)
 
 This repository holds the PC app downloads, the website and the privacy policy. The phone app is on Google
 Play (closed testing for now).
@@ -33,6 +35,9 @@ Play (closed testing for now).
    the phone once.
 5. Choose the **Phonocle** camera in your video app.
 
+Closing the window keeps Phonocle running in the tray. Choose **Quit** in the tray icon's menu to stop
+it, or turn off **Keep running in the tray when closed** in Settings.
+
 ### Sound
 
 All sound is off until you turn it on, on the phone or the PC. **Phone audio** sends the microphone,
@@ -49,6 +54,12 @@ need version 0.7.0 on both.
   sharing, but only the sound is sent. Some apps do not allow it and stay silent.
 
 Use headphones when the microphone and PC sound are both on, to avoid an echo.
+
+### If the picture freezes
+
+Click the ⓘ in the PC app's top bar. It counts the freezes and says whether the Wi-Fi, the phone, the
+decoder or the PC was the reason. **Copy report** copies the measurements to send with a bug report; it
+has the models of the PC and the phone, but no names and no addresses.
 
 `SHA256SUMS` in each release lists the checksums of the files.
 
